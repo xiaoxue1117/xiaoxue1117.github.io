@@ -25,14 +25,13 @@ My research interest includes multilingual speech and audio intelligence, multim
 
 🔥🔥 **Master of Philosophy and PhD Application Deadlines**：🔥🔥 
 
-📅🌱Spring 2027 Intake: **31 October 2026**，apply at [https://sai.cuhk.edu.cn/en/node/35](https://sai.cuhk.edu.cn/en/node/35)
-
 📅🍂Fall 2027 Intake: **31 May 2027**, apply at [https://sai.cuhk.edu.cn/en/node/35](https://sai.cuhk.edu.cn/en/node/35)
 
 ⭐ Applications are reviewed on a rolling basis. Early applications are strongly encouraged!
 
 
 # 🔥 News
+- *2026*: &nbsp;🎉🎉 Two AAAI papers have been accepted for publication!
 - *2026*: &nbsp;🎉🎉 Dr. Gao serves as one of the organizers of [AAAI 2027 workshop](https://aaai.org/conference/aaai/aaai-27/aaai-27-workshop-program-list/)! More details for paper submissions in the [Audio-AAAI2 website](https://sites.google.com/view/audio-aaai/home2027)!
 - *2026*: &nbsp;🎉🎉 One AACL paper and one AACL workshop paper have been accepted for publication!
 - *2026*: &nbsp;🎉🎉 Dr. Gao serves as one of the organizers of [AACL 2026 TrustAudio workshop](https://2026.aaclnet.org/program/workshops/)! More details for paper submissions in the [TrustAudio website](https://trustaudio.github.io/)!
@@ -104,6 +103,7 @@ My research interest includes multilingual speech and audio intelligence, multim
 
 
 -- **Conference Papers** --
+- Chung Tran, **Xiaoxue Gao**, Sakriani Sakti, and Nancy F. Chen, [UniGen: Towards Unified Multimodal Generative Modeling for Simultaneous Language-Guided Speech and Image Synthesis](https://arxiv.org/pdf/2612.10625), IEEE APSIPA, 2026.
 - Jiawen Wang, **Xiaoxue Gao<sup>`*`</sup>**, Zi Haur Pang, and Nancy F. Chen, [EXAM2: Extending Audio Understanding in Multilingual and Multimodal Analysis](https://arxiv.org/pdf/2608.23758), AACL findings, 2026.
 - Zexin Li, Ruili Yao, Yiming Zeng and **Xiaoxue Gao<sup>`*`</sup>**, [Boosting Transferable Adversarial Attacks against Deep Reinforcement Learning](https://arxiv.org/pdf/2610.06083), AACL workshop, 2026.
 - Erica Cooper, **Xiaoxue Gao**, Takuma Okamoto, Tomoki Toda, Nancy F Chen and Hisashi Kawai, [A Large-Scale Dataset of Listener Impressions of Emotional TTS](https://www.isca-archive.org/interspeech_2026/cooper26_interspeech.pdf), Interspeech, 2026.
@@ -135,9 +135,6 @@ Multilingual Multimodal Speech-LLM Emotion Recognition](https://arxiv.org/pdf/26
 - *2020* **Ranked first** in Automatic Lyrics-to-Audio Alignment Task in Music Information Retreval Evaluation eXchange International Benchmarking Competition 2020. The winning Lyrics-to-Audio Alignment system NUS Auto Lyrix Align is now available online as an interactive web interface: The winning Lyrics-to-Audio Alignment system NUS Auto Lyrix Align is now available online as an interactive web interface: [https://autolyrixalign.hltnus.org/](https://autolyrixalign.hltnus.org/)
 - *2020* **Ranked first** in Automatic Lyrics Transcription Task in Music Information Retreval Evaluation eXchange International Benchmarking Competition 2020.
 - *2019* **Best Poster Award Runner Up Prize**, “Speech-to-Singing Conversion and Synthesis” at 4th Workshop for Young Female Researchers in INTERSPEECH, Graz, Austria.
-- *2019* **ISCA Grants**,“Average Modeling for Spectral Mapping in Speech-to-Singing Conversion” at 2019 Speech Processing Courses in Crete Conversational Speech Synthesis: from design to evaluation, University of Crete, Heraklion Crete, Greece.
-- *2016* **Meritorious Winner** (Top 8% winner), American Mathematical Contest in Modeling.
-- *2015* **National Second Prize**, National Undergraduate Electronic Design Contest.
 
 
 # 💬 Talks
@@ -156,6 +153,7 @@ Multilingual Multimodal Speech-LLM Emotion Recognition](https://arxiv.org/pdf/26
 
 
 # 👔 Projects
+- 
 - Synthetic Data Generation for Scaling Multilingual Models, A*STAR, Singapore
 - Expressive and Empathetic Human-AI Interaction by Enhancing Multilingual, Multi-modal Large Language Model, A*STAR, Singapore.
 - Heterogeneous Preference Learning for Value-Aligned Large Language Models in Multicultural Societies: A Resource-Efficient Approach, A*STAR, Singapore.
