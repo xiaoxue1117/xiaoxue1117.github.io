@@ -153,8 +153,8 @@ Multilingual Multimodal Speech-LLM Emotion Recognition](https://arxiv.org/pdf/26
 
 
 # 👔 Projects
-- 
-- Synthetic Data Generation for Scaling Multilingual Models, A*STAR, Singapore
+- Next-Generation Speech and Audio Intelligence and Trustworthy AI, Shenzhen, China.
+- Synthetic Data Generation for Scaling Multilingual Models, A*STAR, Singapore.
 - Expressive and Empathetic Human-AI Interaction by Enhancing Multilingual, Multi-modal Large Language Model, A*STAR, Singapore.
 - Heterogeneous Preference Learning for Value-Aligned Large Language Models in Multicultural Societies: A Resource-Efficient Approach, A*STAR, Singapore.
 - Intelligent Modelling for Decision-making in Critical Urban Systems, A*STAR, Singapore
