@@ -31,6 +31,7 @@ My research interest includes multilingual speech and audio intelligence, multim
 
 
 # 🔥 News
+- *2026*: &nbsp;🎉🎉 One EACL industry track paper has been accepted for publication!
 - *2026*: &nbsp;🎉🎉 Two AAAI papers have been accepted for publication!
 - *2026*: &nbsp;🎉🎉 Dr. Gao serves as one of the organizers of [AAAI 2027 workshop](https://aaai.org/conference/aaai/aaai-27/aaai-27-workshop-program-list/)! More details for paper submissions in the [Audio-AAAI2 website](https://sites.google.com/view/audio-aaai/home2027)!
 - *2026*: &nbsp;🎉🎉 One AACL paper and one AACL workshop paper have been accepted for publication!
@@ -103,6 +104,7 @@ My research interest includes multilingual speech and audio intelligence, multim
 
 
 -- **Conference Papers** --
+- Jianan Chen, **Xiaoxue Gao**, Tatsuya Kawahara, and Nancy F. Chen, [Language-Aware Routing in Mixtures of Experts for Low-Resource Automatic Speech Recognition](https://sap.ist.i.kyoto-u.ac.jp/EN/bib/intl/CHE-APSIPA26.pdf), IEEE APSIPA, 2026.
 - Chung Tran, **Xiaoxue Gao**, Sakriani Sakti, and Nancy F. Chen, [UniGen: Towards Unified Multimodal Generative Modeling for Simultaneous Language-Guided Speech and Image Synthesis](https://arxiv.org/pdf/2612.10625), IEEE APSIPA, 2026.
 - Jiawen Wang, **Xiaoxue Gao<sup>`*`</sup>**, Zi Haur Pang, and Nancy F. Chen, [EXAM2: Extending Audio Understanding in Multilingual and Multimodal Analysis](https://arxiv.org/pdf/2608.23758), AACL findings, 2026.
 - Zexin Li, Ruili Yao, Yiming Zeng and **Xiaoxue Gao<sup>`*`</sup>**, [Boosting Transferable Adversarial Attacks against Deep Reinforcement Learning](https://arxiv.org/pdf/2610.06083), AACL workshop, 2026.
